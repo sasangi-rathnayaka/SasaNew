@@ -27,6 +27,10 @@ const itemSchema = new mongoose.Schema(
       default: "",
       trim: true,
     },
+    manufactureDate: {                                    // ✅ ADD THIS
+      type: Date,
+      required: [true, "Manufacture date is required"],
+    },
   },
   { timestamps: true }
 );
